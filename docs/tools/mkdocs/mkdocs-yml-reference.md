@@ -158,11 +158,11 @@ Listing `plugins:` replaces defaults. Always include `search` again.
 |---|---|---|---|
 | `search` | Full-text search | built-in | Active |
 | `tags` | Tag chips + index page; `tags_allowed` rejects typos | built into Material | Active |
-| `offline` | Site works from file system | built into Material | Phase 8 |
-| `git-revision-date-localized` | "Last updated" date | `mkdocs-git-revision-date-localized-plugin` | Phase 8 |
-| `redirects` | Old URL → new URL after renames | `mkdocs-redirects` | Phase 8 |
+| `offline` | Site works from file system | built into Material | Skipped (conflicts with `navigation.instant`) |
+| `git-revision-date-localized` | "Last update" date from git; CI needs `fetch-depth: 0` | `mkdocs-git-revision-date-localized-plugin` | Active |
+| `redirects` | Old URL → new URL after renames (`redirect_maps`) | `mkdocs-redirects` | Active |
 
-Plugins with own package → add to `requirements.txt`.
+Plugins with own package → add to `requirements.txt` with exact version (`==`).
 
 ## Extra
 
@@ -170,7 +170,7 @@ Plugins with own package → add to `requirements.txt`.
 |---|---|---|
 | `extra.social` | Footer social icons + links | Active |
 | `extra.generator` | `false` hides "Made with Material" | Optional |
-| `extra_css` | Custom CSS files under `docs/` | Phase 8 |
+| `extra_css` | Custom CSS files under `docs/` (`stylesheets/extra.css`) | Active |
 | `extra_javascript` | Custom JS files under `docs/` | As needed |
 
 ---

@@ -1,6 +1,12 @@
-# CORE
-# mkdocs
-mkdocs>=1.6,<2
+# Pinned exact versions: reproducible builds.
+# Dependabot opens PRs to bump these (.github/dependabot.yml).
+
+# CORE (stay below 2.0: plugins break)
+mkdocs==1.6.1
 
 # THEME
-mkdocs-material
+mkdocs-material==9.7.7
+
+# PLUGINS
+mkdocs-git-revision-date-localized-plugin==1.7.3
+mkdocs-redirects==1.2.3

@@ -135,6 +135,20 @@ plugins:
         - git
         - figma
         - mkdocs
+  # "Last update" date at page bottom (from git log; CI needs fetch-depth: 0)
+  - git-revision-date-localized:
+      type: timeago
+      enable_creation_date: true
+      fallback_to_build_date: true
+      strict: false        # uncommitted pages: no warning, so --strict still passes
+  # Old URL -> new page after renames. Add an entry per renamed published page.
+  - redirects:
+      redirect_maps: {}
+        # old/path.md: new/path.md
+
+# ---------- Custom CSS ----------
+extra_css:
+  - stylesheets/extra.css
 
 # ---------- Extra ----------
 extra:
@@ -215,6 +229,7 @@ nav:
       - Ubuntu:
           - os/ubuntu/index.md
           - Cheat Sheet: os/ubuntu/cheat-sheet.md
+          - Developer Setup: os/ubuntu/ubuntu-setup.md
           - Terminal: os/ubuntu/terminal.md
           - Install Softwares: os/ubuntu/install-softwares.md
       - Windows:

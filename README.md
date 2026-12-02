@@ -27,6 +27,7 @@ docs/
 ├── about.md         about this site
 ├── tags.md          tag index (auto)
 ├── assets/          favicon, shared images
+├── stylesheets/     extra.css (custom styles)
 ├── cloud/           AWS, Azure
 ├── languages/       Python, JavaScript, Java
 ├── frameworks/      React, FastAPI
@@ -37,7 +38,8 @@ docs/
 ├── genai/           Prompts, LangChain
 └── tools/           Git, Figma, MkDocs
 mkdocs.yml           site config + navigation
-requirements.txt     Python dependencies
+requirements.txt     Python dependencies (pinned)
+.github/             deploy workflow, dependabot
 ```
 
 Each folder: `index.md` (landing) + `cheat-sheet.md` (quick reference).

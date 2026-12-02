@@ -42,7 +42,7 @@ Related guides:
 | 5 | Homepage + about | Landing dashboard | Done |
 | 6 | Tags + related links | Tag index, cross-links | Done (content: ongoing) |
 | 7 | Deploy | Live on GitHub Pages | Done |
-| 8 | Extras | Domain, plugins | To do |
+| 8 | Extras | Dates, redirects, CSS, Dependabot, pinned SHAs | Done (blog, social, offline, domain: skipped) |
 
 ---
 
@@ -805,7 +805,7 @@ jobs:
 | `--strict` | Broken link / bad tag = no deploy |
 | `upload-pages-artifact` → `deploy-pages` | Official Pages flow, no `gh-pages` branch |
 
-Hardening (optional): pin each action to full commit SHA instead of `@v4`. Find SHA on action's GitHub releases page.
+Phase 8 adds `fetch-depth: 0` and pins every action to a commit SHA. See Phase 8, steps 1 and 5.
 
 ### 4. GitHub settings (browser, one time)
 
@@ -855,7 +855,140 @@ git switch main && git merge dev && git push   # publish
 
 ## Phase 8: Extras
 
-_To do._
+Optional polish. Each step: change, `mkdocs build --strict`, check.
+
+### 1. Last-updated date
+
+Plugin reads `git log` per `.md` file at build time. Material shows date at page bottom.
+
+```bash
+pip install mkdocs-git-revision-date-localized-plugin
+```
+
+```yaml
+# mkdocs.yml → plugins:
+  - git-revision-date-localized:
+      type: timeago                # "3 days ago"; or: date, datetime
+      enable_creation_date: true   # also "Created" date
+      fallback_to_build_date: true # no git history → build date
+      strict: false                # uncommitted page: no warning, --strict passes
+```
+
+```yaml
+# deploy.yml → checkout step
+- uses: actions/checkout@<sha> # v4.4.0
+  with:
+    fetch-depth: 0     # default 1 = last commit only → every page same date
+```
+
+Check: `mkdocs serve` → bottom of any page → "Last update".
+
+### 2. Redirects
+
+GitHub Pages = static files, no server redirects. Plugin writes small HTML file at old path → forwards to new page.
+
+```bash
+pip install mkdocs-redirects
+```
+
+```yaml
+# mkdocs.yml → plugins:
+  - redirects:
+      redirect_maps: {}            # empty until first rename
+        # old/path.md: new/path.md
+```
+
+Rule: only list old paths that no longer exist. Flow: Conventions → Moving and renaming.
+
+Check: add test entry, build, open `site/<old-path>/index.html` → `url=` points to new page. Remove test entry.
+
+### 3. Custom CSS
+
+File: `docs/stylesheets/extra.css`. Loaded after Material.
+
+```yaml
+# mkdocs.yml
+extra_css:
+  - stylesheets/extra.css
+```
+
+```css
+.md-grid { max-width: 1440px; }                        /* wider content */
+.md-typeset table:not([class]) { font-size: 0.75rem; } /* compact tables */
+.md-typeset .grid.cards > ul > li:hover { transform: translateY(-2px); }
+```
+
+Check: `mkdocs serve` → reload. Material colors: override CSS variables (`--md-primary-fg-color`).
+
+### 4. Pin requirements + Dependabot
+
+Pin exact versions = reproducible builds. Get current versions:
+
+```bash
+pip freeze | grep -iE '^mkdocs'
+```
+
+```text
+# requirements.txt
+mkdocs==1.6.1
+mkdocs-material==9.7.7
+mkdocs-git-revision-date-localized-plugin==1.7.3
+mkdocs-redirects==1.2.3
+```
+
+File: `.github/dependabot.yml`. GitHub reads it from default branch (`main`). Weekly PRs for outdated versions. Merge PR → deploy build runs `--strict` → bad update caught.
+
+```yaml
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }
+  - package-ecosystem: pip
+    directory: "/"
+    schedule: { interval: weekly }
+    ignore:
+      - dependency-name: "mkdocs"
+        update-types: ["version-update:semver-major"]   # MkDocs 2.0 breaks plugins
+```
+
+Check (after push): Repo → **Insights → Dependency graph → Dependabot**.
+
+### 5. Pin action SHAs
+
+Tag (`@v4`) can be moved by action owner or attacker. Commit SHA cannot. Workflow has `pages: write` + `id-token: write` → worth pinning.
+
+```bash
+# commit SHA for a tag (no gh needed)
+git ls-remote https://github.com/actions/checkout 'refs/tags/v4.*' | sort -t/ -k3 -V | tail -1
+```
+
+```yaml
+- uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+```
+
+Keep `# vX.Y.Z` comment: Dependabot updates SHA + comment together.
+
+Annotated tag: `git ls-remote` shows extra `^{}` line. Use SHA on `^{}` line (commit, not tag object).
+
+### Skipped on purpose
+
+| Item | Why skipped |
+|---|---|
+| `glightbox` (image zoom) | No images yet. Add with first diagrams |
+| `blog` | Reference notes, not posts |
+| `social` cards | Needs Cairo libs in CI, slower builds |
+| `offline` | Conflicts with `navigation.instant`; site is hosted |
+| Custom domain | No domain. Steps: DNS `CNAME notes → <user>.github.io`, Settings → Pages → Custom domain, Enforce HTTPS, update `site_url` |
+
+### 6. Commit
+
+```bash
+mkdocs build --strict
+git add -A
+git commit -m "build: add date and redirect plugins, css, dependabot, pin actions"
+git switch main && git merge dev && git push
+```
 
 ---
 
@@ -878,6 +1011,9 @@ git push                           # Phase 7+: auto-deploys
 | `mkdocs: command not found` | Activate venv: `source .venv/bin/activate` |
 | Home page 404 | Create `docs/index.md` |
 | `.sh` / `.cmd` note missing | Rename to `.md`, wrap content in code fence |
+| `has no git logs, using current timestamp` | Page not committed yet. Commit it, or keep `strict: false` on plugin |
+| Every page shows same "Last update" in CI | Checkout needs `fetch-depth: 0` |
+| MkDocs 2.0 notice in build output | Info only, not a warning. Silence: `DISABLE_MKDOCS_2_WARNING=true` |
 | Notes show as giant headings | Wrap script content in ```` ```bash ```` fence |
 | `WARNING ... contains a link ... not found` | Fix relative path; check with `mkdocs build --strict` |
 | `[Errno 98] Address already in use` | Other `mkdocs serve` running; stop it or use `-a 127.0.0.1:8001` |

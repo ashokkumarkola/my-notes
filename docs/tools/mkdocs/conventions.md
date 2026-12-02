@@ -136,7 +136,14 @@ mkdocs build --strict              # confirm no broken links
 ```
 
 - Commit renames separately from content edits.
-- Published pages: renaming breaks URLs. Add redirects (Phase 8).
+- Published pages: renaming breaks URLs. Add redirect in `mkdocs.yml`:
+
+```yaml
+plugins:
+  - redirects:
+      redirect_maps:
+        old/path.md: new/path.md
+```
 
 ## Git
 
