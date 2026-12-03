@@ -231,7 +231,6 @@ nav:
           - Cheat Sheet: os/ubuntu/cheat-sheet.md
           - Developer Setup: os/ubuntu/ubuntu-setup.md
           - Terminal: os/ubuntu/terminal.md
-          - Install Softwares: os/ubuntu/install-softwares.md
       - Windows:
           - os/windows/index.md
           - Cheat Sheet: os/windows/cheat-sheet.md
