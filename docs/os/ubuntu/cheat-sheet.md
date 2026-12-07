@@ -222,7 +222,7 @@ sudo ufw disable
 
 ### Routine update
 
-Same as [Update and clean](setup.md#update-and-clean), plus snaps:
+Same as [Update and clean](../os-setup.md#update-and-clean), plus snaps:
 
 ```bash
 sudo apt update && sudo apt upgrade -y

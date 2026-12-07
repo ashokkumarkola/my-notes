@@ -32,6 +32,7 @@ docs/
 ├── databases/        SQL, PostgreSQL, MongoDB
 ├── ai/               prompting, LangChain
 ├── cloud/            AWS, Azure
+├── devops/           Docker, Kubernetes, Terraform
 ├── version-control/  Git, GitHub
 ├── editors/          VS Code
 └── documentation/    MkDocs

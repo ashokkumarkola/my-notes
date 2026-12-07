@@ -7,7 +7,7 @@ tags:
 
 # Python Environments
 
-One isolated environment per project. Install: [Ubuntu setup → Python](../../os/ubuntu/setup.md#python).
+One isolated environment per project. Install: [Languages Setup → Python](../languages-setup.md#python).
 
 Pick one tool per project.
 

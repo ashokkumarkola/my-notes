@@ -2,6 +2,7 @@
 
 | Section | Content |
 |---|---|
+| [Setup](databases-setup.md) | PostgreSQL, pgAdmin, Redis, MongoDB, Flyway |
 | [SQL](sql/index.md) | Standard SQL queries |
 | [PostgreSQL](postgresql/index.md) | Postgres + `psql` CLI |
 | [MongoDB](mongodb/index.md) | Document NoSQL + `mongosh` |

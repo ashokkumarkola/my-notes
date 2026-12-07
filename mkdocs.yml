@@ -115,6 +115,7 @@ plugins:
         - databases
         - ai
         - cloud
+        - devops
         - version-control
         - editors
         - documentation
@@ -178,7 +179,7 @@ plugins:
         ide/vscode/index.md: editors/vscode/index.md
         os/cheat-sheet.md: os/shells/cheat-sheet.md
         os/ubuntu/terminal.md: os/linux/commands.md
-        os/ubuntu/ubuntu-setup.md: os/ubuntu/setup.md
+        os/ubuntu/ubuntu-setup.md: developer-setup.md
         os/windows/command-prompt.md: os/shells/cmd.md
         tools/figma/cheat-sheet.md: frontend/figma/cheat-sheet.md
         tools/figma/index.md: frontend/figma/index.md
@@ -221,6 +222,7 @@ validation:
 nav:
   - Home:
       - index.md
+      - Developer Setup: developer-setup.md
       - About:
           - about/index.md
           - Conventions: about/conventions.md
@@ -232,24 +234,25 @@ nav:
           - Networking: fundamentals/networking.md
       - OS:
           - os/index.md
+          - Setup: os/os-setup.md
           - Shells:
               - os/shells/index.md
+              - Setup: os/shells/shell-setup.md
               - Cheat Sheet: os/shells/cheat-sheet.md
               - CMD: os/shells/cmd.md
           - Linux:
               - os/linux/index.md
               - Commands: os/linux/commands.md
-              - SSH: os/linux/ssh.md
           - Ubuntu:
               - os/ubuntu/index.md
               - Cheat Sheet: os/ubuntu/cheat-sheet.md
-              - Setup: os/ubuntu/setup.md
               - Backup: os/ubuntu/backup.md
           - Windows:
               - os/windows/index.md
               - Cheat Sheet: os/windows/cheat-sheet.md
   - Languages:
       - languages/index.md
+      - Setup: languages/languages-setup.md
       - Python:
           - languages/python/index.md
           - Cheat Sheet: languages/python/cheat-sheet.md
@@ -263,6 +266,7 @@ nav:
   - Web:
       - Frontend:
           - frontend/index.md
+          - Setup: frontend/frontend-setup.md
           - Cheat Sheet: frontend/cheat-sheet.md
           - Concepts: frontend/concepts.md
           - React:
@@ -273,10 +277,12 @@ nav:
               - Cheat Sheet: frontend/figma/cheat-sheet.md
       - Backend:
           - backend/index.md
+          - Setup: backend/backend-setup.md
           - Cheat Sheet: backend/cheat-sheet.md
           - Roadmap: backend/roadmap.md
           - APIs:
               - backend/apis/index.md
+              - Setup: backend/apis/apis-setup.md
               - Cheat Sheet: backend/apis/cheat-sheet.md
           - Security:
               - backend/security/index.md
@@ -286,6 +292,7 @@ nav:
               - Cheat Sheet: backend/fastapi/cheat-sheet.md
   - Databases:
       - databases/index.md
+      - Setup: databases/databases-setup.md
       - SQL:
           - databases/sql/index.md
           - Cheat Sheet: databases/sql/cheat-sheet.md
@@ -297,6 +304,7 @@ nav:
           - Cheat Sheet: databases/mongodb/cheat-sheet.md
   - AI:
       - ai/index.md
+      - Setup: ai/ai-setup.md
       - Cheat Sheet: ai/cheat-sheet.md
       - Prompting:
           - ai/prompting/index.md
@@ -307,6 +315,7 @@ nav:
   - Infrastructure:
       - Cloud:
           - cloud/index.md
+          - Setup: cloud/cloud-setup.md
           - Cheat Sheet: cloud/cheat-sheet.md
           - Concepts: cloud/concepts.md
           - AWS:
@@ -317,9 +326,14 @@ nav:
               - cloud/azure/index.md
               - Cheat Sheet: cloud/azure/cheat-sheet.md
               - Notes: cloud/azure/notes.md
+      - DevOps:
+          - devops/index.md
+          - Containers Setup: devops/containers-setup.md
+          - DevOps Setup: devops/devops-setup.md
   - Workflow:
       - Version Control:
           - version-control/index.md
+          - Setup: version-control/version-control-setup.md
           - Git:
               - version-control/git/index.md
               - Cheat Sheet: version-control/git/cheat-sheet.md
@@ -330,12 +344,14 @@ nav:
               - Multiple Accounts: version-control/github/multiple-accounts.md
       - Editors:
           - editors/index.md
+          - Setup: editors/editors-setup.md
           - VS Code:
               - editors/vscode/index.md
               - Cheat Sheet: editors/vscode/cheat-sheet.md
               - Extensions: editors/vscode/extensions.md
       - Documentation:
           - documentation/index.md
+          - Setup: documentation/documentation-setup.md
           - MkDocs:
               - documentation/mkdocs/index.md
               - Cheat Sheet: documentation/mkdocs/cheat-sheet.md

@@ -48,6 +48,7 @@ backend/          fastapi, apis, security, (architecture)
 databases/        sql, postgresql, mongodb
 ai/               prompting, langchain
 cloud/            aws, azure
+devops/           containers, ci/cd, iac
 version-control/  git, github
 editors/          vscode
 documentation/    mkdocs
@@ -65,6 +66,7 @@ Go in order, stop at the first yes:
 
 - **Tie-break:** serves one domain → inside it (AWS CLI → `cloud/aws/`). Serves many → own folder (Git, Docker, SSH).
 - **No kind folders:** no `frameworks/`, `tools/`, `misc/`. FastAPI goes in `backend/`, not `frameworks/`.
+- **Installed something?** Add a `##` to the `<category>-setup.md` of its category (e.g. Redis → `databases/databases-setup.md`). No setup file yet → create it, add it to `nav`, link it from [Developer Setup](../developer-setup.md). Install steps live only there.
 - **Not sure?** Write it in the nearest topic's `notes.md`, sort later. Never create a category for one page.
 
 | Topic | Goes in |
@@ -80,7 +82,7 @@ Go in order, stop at the first yes:
 | Linux commands, SSH | `os/linux/` |
 | apt, snap, setup, backup | `os/ubuntu/` |
 | Git / GitHub | `version-control/git/`, `version-control/github/` |
-| Docker, Kubernetes, CI/CD, Terraform | `devops/<name>/` (new category when first note exists) |
+| Docker, Kubernetes, CI/CD, Terraform | `devops/` |
 | AWS CLI | `cloud/aws/cli.md` |
 | pgAdmin, psql, Flyway | `databases/postgresql/` |
 | RAG, Ollama, agents | `ai/<name>/` |
@@ -98,6 +100,7 @@ Go in order, stop at the first yes:
 |---|---|---|
 | `index.md` | What it is (1 line) + table of pages | Links only |
 | `cheat-sheet.md` | Commands, tables, syntax | No theory, no long sentences |
+| `<category>-setup.md` | Install + first-time config + verify, one `##` per tool | Commands only. Linked from [Developer Setup](../developer-setup.md) |
 | `<subtopic>.md` | Full notes, explanations | [Note template](note-templates.md) |
 
 ## Pages
@@ -125,7 +128,7 @@ tags:
 | Kind | Allowed |
 |---|---|
 | Page type (exactly 1) | `cheat-sheet` · `notes` · `guide` · `roadmap` · `prompt` |
-| Category (exactly 1) | top folder: `about` · `fundamentals` · `os` · `languages` · `frontend` · `backend` · `databases` · `ai` · `cloud` · `version-control` · `editors` · `documentation` |
+| Category (exactly 1) | top folder: `about` · `fundamentals` · `os` · `languages` · `frontend` · `backend` · `databases` · `ai` · `cloud` · `devops` · `version-control` · `editors` · `documentation` |
 | Topic (1–3) | `aws` `azure` `python` `javascript` `java` `react` `fastapi` `sql` `postgresql` `mongodb` `backend` `frontend` `ubuntu` `windows` `vscode` `langchain` `git` `figma` `mkdocs` |
 
 Rules:

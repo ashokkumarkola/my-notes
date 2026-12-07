@@ -88,6 +88,7 @@ Press ++slash++ to search all notes.
 
 ## Quick links
 
+[:material-laptop: Developer Setup](developer-setup.md){ .md-button .md-button--primary }
 [:material-git: Git](version-control/git/cheat-sheet.md){ .md-button }
 [:material-ubuntu: Ubuntu](os/ubuntu/cheat-sheet.md){ .md-button }
 [:material-language-python: Python](languages/python/cheat-sheet.md){ .md-button }
