@@ -102,5 +102,5 @@ mongoimport --db mydb --collection users --file users.json
 ## Related
 
 - [SQL](../sql/cheat-sheet.md)
-- [PostgreSQL](../psql/cheat-sheet.md)
+- [PostgreSQL](../postgresql/cheat-sheet.md)
 - [SQL vs NoSQL](../index.md)

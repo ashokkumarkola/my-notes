@@ -14,15 +14,15 @@ Press ++slash++ to search all notes.
 
 <div class="grid cards" markdown>
 
--   :material-cloud-outline:{ .lg .middle } **Cloud**
+-   :material-monitor:{ .lg .middle } **Foundations**
 
     ---
 
-    Cloud models, service mapping.
+    Computing basics, shells, Linux, Ubuntu, Windows.
 
-    [AWS](cloud/aws/index.md) · [Azure](cloud/azure/index.md)
+    [Fundamentals](fundamentals/index.md) · [Shells](os/shells/index.md) · [Linux](os/linux/index.md) · [Ubuntu](os/ubuntu/index.md)
 
-    [:octicons-arrow-right-24: Open](cloud/index.md)
+    [:octicons-arrow-right-24: Open](os/index.md)
 
 -   :material-code-braces:{ .lg .middle } **Languages**
 
@@ -34,15 +34,15 @@ Press ++slash++ to search all notes.
 
     [:octicons-arrow-right-24: Open](languages/index.md)
 
--   :material-layers-outline:{ .lg .middle } **Frameworks**
+-   :material-web:{ .lg .middle } **Web**
 
     ---
 
-    UI and API frameworks.
+    Frontend, backend, APIs, security.
 
-    [React](frameworks/react/index.md) · [FastAPI](frameworks/fastapi/index.md)
+    [React](frontend/react/index.md) · [FastAPI](backend/fastapi/index.md) · [APIs](backend/apis/index.md)
 
-    [:octicons-arrow-right-24: Open](frameworks/index.md)
+    [:octicons-arrow-right-24: Open](backend/index.md)
 
 -   :material-database:{ .lg .middle } **Databases**
 
@@ -50,69 +50,49 @@ Press ++slash++ to search all notes.
 
     SQL, Postgres, NoSQL.
 
-    [SQL](databases/sql/index.md) · [PostgreSQL](databases/psql/index.md) · [MongoDB](databases/mongodb/index.md)
+    [SQL](databases/sql/index.md) · [PostgreSQL](databases/postgresql/index.md) · [MongoDB](databases/mongodb/index.md)
 
     [:octicons-arrow-right-24: Open](databases/index.md)
 
--   :material-web:{ .lg .middle } **Fullstack**
-
-    ---
-
-    HTTP, REST, browser basics.
-
-    [Backend](fullstack/backend/index.md) · [Frontend](fullstack/frontend/index.md)
-
-    [:octicons-arrow-right-24: Open](fullstack/index.md)
-
--   :material-monitor:{ .lg .middle } **OS**
-
-    ---
-
-    Shell commands across systems.
-
-    [Ubuntu](os/ubuntu/index.md) · [Windows](os/windows/index.md)
-
-    [:octicons-arrow-right-24: Open](os/index.md)
-
--   :material-microsoft-visual-studio-code:{ .lg .middle } **IDE**
-
-    ---
-
-    Editor shortcuts, CLI, settings.
-
-    [VS Code](ide/vscode/index.md)
-
-    [:octicons-arrow-right-24: Open](ide/index.md)
-
--   :material-robot-outline:{ .lg .middle } **GenAI**
+-   :material-robot-outline:{ .lg .middle } **AI**
 
     ---
 
     LLM terms, prompts, frameworks.
 
-    [Prompts](genai/prompts/index.md) · [LangChain](genai/langchain/index.md)
+    [Prompting](ai/prompting/index.md) · [LangChain](ai/langchain/index.md)
 
-    [:octicons-arrow-right-24: Open](genai/index.md)
+    [:octicons-arrow-right-24: Open](ai/index.md)
 
--   :material-tools:{ .lg .middle } **Tools**
+-   :material-cloud-outline:{ .lg .middle } **Infrastructure**
 
     ---
 
-    Version control, design, docs.
+    Cloud models, service mapping.
 
-    [Git](tools/git/index.md) · [Figma](tools/figma/index.md) · [MkDocs](tools/mkdocs/index.md)
+    [AWS](cloud/aws/index.md) · [Azure](cloud/azure/index.md)
 
-    [:octicons-arrow-right-24: Open](tools/index.md)
+    [:octicons-arrow-right-24: Open](cloud/index.md)
+
+-   :material-source-branch:{ .lg .middle } **Workflow**
+
+    ---
+
+    Version control, editors, docs.
+
+    [Git](version-control/git/index.md) · [VS Code](editors/vscode/index.md) · [MkDocs](documentation/mkdocs/index.md)
+
+    [:octicons-arrow-right-24: Open](version-control/index.md)
 
 </div>
 
 ## Quick links
 
-[:material-git: Git](tools/git/cheat-sheet.md){ .md-button }
+[:material-git: Git](version-control/git/cheat-sheet.md){ .md-button }
 [:material-ubuntu: Ubuntu](os/ubuntu/cheat-sheet.md){ .md-button }
 [:material-language-python: Python](languages/python/cheat-sheet.md){ .md-button }
 [:material-database-search: SQL](databases/sql/cheat-sheet.md){ .md-button }
-[:material-book-open-page-variant: MkDocs](tools/mkdocs/cheat-sheet.md){ .md-button }
+[:material-book-open-page-variant: MkDocs](documentation/mkdocs/cheat-sheet.md){ .md-button }
 
 ## How to use
 
@@ -120,4 +100,4 @@ Press ++slash++ to search all notes.
 - Every topic has a **Cheat Sheet**: commands and tables only.
 - **Search** with ++slash++ or the magnifier icon.
 
-[:material-information-outline: About this site](about.md)
+[:material-information-outline: About this site](about/index.md)

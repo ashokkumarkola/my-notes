@@ -3,5 +3,5 @@
 | Page | Content |
 |---|---|
 | [Cheat sheet](cheat-sheet.md) | Files, permissions, processes, network, apt |
-| [Developer setup](ubuntu-setup.md) | Fresh install → full dev machine: tools, Python, Docker, cloud, DB |
-| [Terminal](terminal.md) | Terminal notes |
+| [Developer setup](setup.md) | Fresh install → dev machine: install and verify |
+| [Backup](backup.md) | Back up and restore configs, keys, packages |

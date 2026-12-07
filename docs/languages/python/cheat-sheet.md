@@ -145,6 +145,6 @@ if __name__ == "__main__":
 
 ## Related
 
-- [FastAPI](../../frameworks/fastapi/cheat-sheet.md)
-- [LangChain](../../genai/langchain/cheat-sheet.md)
+- [FastAPI](../../backend/fastapi/cheat-sheet.md)
+- [LangChain](../../ai/langchain/cheat-sheet.md)
 - [Java](../java/cheat-sheet.md)

@@ -1,0 +1,89 @@
+# Migration map. Paths are relative to docs/. Read by migrate.py.
+#
+#   move   <old>  <new>             git mv the file
+#   remove <old>  <redirect-to>     git rm a link-only landing page of a dissolved category
+#   alias  <old>  <new>             file already moved (ide -> editors); only fix links + add redirect
+#   stub   <new>  <Title>           create a new index.md landing page
+#
+# Files not listed stay where they are.
+
+# ---------- Home / About ----------
+move   about.md                               about/index.md
+move   tools/mkdocs/conventions.md            about/conventions.md
+move   tools/mkdocs/note-template.md          about/note-templates.md
+
+# ---------- Fundamentals ----------
+stub   fundamentals/index.md                  Fundamentals
+move   fullstack/backend/backend-notes.md     fundamentals/networking.md
+
+# ---------- OS ----------
+stub   os/linux/index.md                      Linux
+move   os/ubuntu/terminal.md                  os/linux/commands.md
+move   os/ubuntu/ubuntu-setup.md              os/ubuntu/setup.md
+stub   os/shells/index.md                     Shells
+move   os/cheat-sheet.md                      os/shells/cheat-sheet.md
+move   os/windows/command-prompt.md           os/shells/cmd.md
+
+# ---------- Frontend ----------
+move   fullstack/frontend/index.md            frontend/index.md
+move   fullstack/frontend/cheat-sheet.md      frontend/cheat-sheet.md
+move   fullstack/frontend/frontend.md         frontend/concepts.md
+move   frameworks/react/index.md              frontend/react/index.md
+move   frameworks/react/cheat-sheet.md        frontend/react/cheat-sheet.md
+move   tools/figma/index.md                   frontend/figma/index.md
+move   tools/figma/cheat-sheet.md             frontend/figma/cheat-sheet.md
+
+# ---------- Backend ----------
+move   fullstack/backend/index.md             backend/index.md
+move   fullstack/backend/cheat-sheet.md       backend/cheat-sheet.md
+move   fullstack/backend/backend-roadmap.md   backend/roadmap.md
+move   frameworks/fastapi/index.md            backend/fastapi/index.md
+move   frameworks/fastapi/cheat-sheet.md      backend/fastapi/cheat-sheet.md
+
+# ---------- Databases ----------
+move   databases/psql/index.md                databases/postgresql/index.md
+move   databases/psql/cheat-sheet.md          databases/postgresql/cheat-sheet.md
+
+# ---------- Version control ----------
+stub   version-control/index.md               Version Control
+move   tools/git/index.md                     version-control/git/index.md
+move   tools/git/cheat-sheet.md               version-control/git/cheat-sheet.md
+move   tools/git/git-commands.md              version-control/git/commands.md
+move   tools/git/git-notes.md                 version-control/git/concepts.md
+move   tools/git/git.md                       version-control/git/notes.md
+stub   version-control/github/index.md        GitHub
+move   tools/git/add-ssh-keys.md              version-control/github/multiple-accounts.md
+
+# ---------- AI ----------
+move   genai/index.md                         ai/index.md
+move   genai/cheat-sheet.md                   ai/cheat-sheet.md
+move   genai/prompts/index.md                 ai/prompting/index.md
+move   genai/prompts/prompt.md                ai/prompting/refactor-react-page.md
+move   genai/langchain/index.md               ai/langchain/index.md
+move   genai/langchain/cheat-sheet.md         ai/langchain/cheat-sheet.md
+
+# ---------- Cloud ----------
+move   cloud/cloud-concepts.md                cloud/concepts.md
+move   cloud/aws/aws-notes.md                 cloud/aws/notes.md
+move   cloud/azure/azure-notes.md             cloud/azure/notes.md
+
+# ---------- Editors (already moved in working tree) ----------
+alias  ide/index.md                           editors/index.md
+alias  ide/vscode/index.md                    editors/vscode/index.md
+alias  ide/vscode/cheat-sheet.md              editors/vscode/cheat-sheet.md
+alias  ide/vscode/extensions.md               editors/vscode/extensions.md
+
+# ---------- Documentation ----------
+stub   documentation/index.md                 Documentation
+move   tools/mkdocs/index.md                  documentation/mkdocs/index.md
+move   tools/mkdocs/cheat-sheet.md            documentation/mkdocs/cheat-sheet.md
+move   tools/mkdocs/mkdocs-setup-guide.md     documentation/mkdocs/setup-guide.md
+move   tools/mkdocs/mkdocs-phases.md          documentation/mkdocs/phases.md
+move   tools/mkdocs/mkdocs-format-guide.md    documentation/mkdocs/format-guide.md
+move   tools/mkdocs/format-demo.md            documentation/mkdocs/format-demo.md
+move   tools/mkdocs/mkdocs-yml-reference.md   documentation/mkdocs/config-reference.md
+
+# ---------- Dissolved categories (link-only landing pages; content lives on in git history) ----------
+remove tools/index.md                         index.md
+remove frameworks/index.md                    index.md
+remove fullstack/index.md                     index.md

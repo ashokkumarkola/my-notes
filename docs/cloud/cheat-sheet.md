@@ -67,4 +67,4 @@ tags:
 
 - [AWS cheat sheet](aws/cheat-sheet.md)
 - [Azure cheat sheet](azure/cheat-sheet.md)
-- [Cloud concepts](cloud-concepts.md)
+- [Cloud concepts](concepts.md)

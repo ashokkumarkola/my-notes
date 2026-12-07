@@ -3,7 +3,7 @@
 | Section | Content |
 |---|---|
 | [SQL](sql/index.md) | Standard SQL queries |
-| [PostgreSQL](psql/index.md) | Postgres + `psql` CLI |
+| [PostgreSQL](postgresql/index.md) | Postgres + `psql` CLI |
 | [MongoDB](mongodb/index.md) | Document NoSQL + `mongosh` |
 
 ## SQL vs NoSQL

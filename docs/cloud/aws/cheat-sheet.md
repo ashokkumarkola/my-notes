@@ -98,4 +98,4 @@ aws logs tail /aws/lambda/fn --follow
 
 - [Azure cheat sheet](../azure/cheat-sheet.md)
 - [Cloud cheat sheet](../cheat-sheet.md)
-- [AWS notes](aws-notes.md)
+- [AWS notes](notes.md)

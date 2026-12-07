@@ -113,6 +113,6 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned   # allow local scripts
 
 ## Related
 
-- [OS command map](../cheat-sheet.md)
+- [OS command map](../shells/cheat-sheet.md)
 - [Ubuntu](../ubuntu/cheat-sheet.md)
-- [VS Code](../../ide/vscode/cheat-sheet.md)
+- [VS Code](../../editors/vscode/cheat-sheet.md)

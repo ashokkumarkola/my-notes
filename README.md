@@ -23,20 +23,22 @@ mkdocs serve                      # http://127.0.0.1:8000
 
 ```text
 docs/
-├── index.md         homepage dashboard
-├── about.md         about this site
-├── tags.md          tag index (auto)
-├── assets/          favicon, shared images
-├── stylesheets/     extra.css (custom styles)
-├── cloud/           AWS, Azure
-├── languages/       Python, JavaScript, Java
-├── frameworks/      React, FastAPI
-├── databases/       SQL, PostgreSQL, MongoDB
-├── fullstack/       Backend, frontend
-├── os/              Ubuntu, Windows
-├── ide/             VS Code
-├── genai/           Prompts, LangChain
-└── tools/           Git, Figma, MkDocs
+├── index.md          homepage dashboard
+├── tags.md           tag index (auto)
+├── assets/           favicon, shared images
+├── stylesheets/      extra.css (custom styles)
+├── about/            this site: conventions, templates
+├── fundamentals/     networking, CS basics
+├── os/               shells, Linux, Ubuntu, Windows
+├── languages/        Python, JavaScript, Java (+ runtimes, package managers)
+├── frontend/         React, Figma
+├── backend/          FastAPI, APIs, security
+├── databases/        SQL, PostgreSQL, MongoDB
+├── ai/               prompting, LangChain
+├── cloud/            AWS, Azure
+├── version-control/  Git, GitHub
+├── editors/          VS Code
+└── documentation/    MkDocs
 mkdocs.yml           site config + navigation
 requirements.txt     Python dependencies (pinned)
 .github/             deploy workflow, dependabot

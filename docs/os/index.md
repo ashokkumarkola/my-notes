@@ -1,7 +1,10 @@
 # Operating Systems
 
-| Page | Content |
+The machine you work on: shells, Linux, Ubuntu, Windows.
+
+| Section | Content |
 |---|---|
-| [Cheat sheet](cheat-sheet.md) | Linux ↔ Windows command map |
-| [Ubuntu](ubuntu/index.md) | Terminal, apt, system |
-| [Windows](windows/index.md) | CMD, PowerShell |
+| [Shells](shells/index.md) | bash, CMD, PowerShell: same task side by side |
+| [Linux](linux/index.md) | Commands and SSH, any distro |
+| [Ubuntu](ubuntu/index.md) | apt, setup, backup |
+| [Windows](windows/index.md) | Windows-specific commands |

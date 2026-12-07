@@ -1,0 +1,118 @@
+nav:
+  - Home:
+      - index.md
+      - About:
+          - about/index.md
+          - Conventions: about/conventions.md
+          - Note Templates: about/note-templates.md
+      - Tags: tags.md
+  - Foundations:
+      - Fundamentals:
+          - fundamentals/index.md
+          - Networking: fundamentals/networking.md
+      - OS:
+          - os/index.md
+          - Shells:
+              - os/shells/index.md
+              - Cheat Sheet: os/shells/cheat-sheet.md
+              - CMD: os/shells/cmd.md
+          - Linux:
+              - os/linux/index.md
+              - Commands: os/linux/commands.md
+          - Ubuntu:
+              - os/ubuntu/index.md
+              - Cheat Sheet: os/ubuntu/cheat-sheet.md
+              - Setup: os/ubuntu/setup.md
+          - Windows:
+              - os/windows/index.md
+              - Cheat Sheet: os/windows/cheat-sheet.md
+  - Languages:
+      - languages/index.md
+      - Python:
+          - languages/python/index.md
+          - Cheat Sheet: languages/python/cheat-sheet.md
+      - JavaScript:
+          - languages/javascript/index.md
+          - Cheat Sheet: languages/javascript/cheat-sheet.md
+      - Java:
+          - languages/java/index.md
+          - Cheat Sheet: languages/java/cheat-sheet.md
+  - Web:
+      - Frontend:
+          - frontend/index.md
+          - Cheat Sheet: frontend/cheat-sheet.md
+          - Concepts: frontend/concepts.md
+          - React:
+              - frontend/react/index.md
+              - Cheat Sheet: frontend/react/cheat-sheet.md
+          - Figma:
+              - frontend/figma/index.md
+              - Cheat Sheet: frontend/figma/cheat-sheet.md
+      - Backend:
+          - backend/index.md
+          - Cheat Sheet: backend/cheat-sheet.md
+          - Roadmap: backend/roadmap.md
+          - FastAPI:
+              - backend/fastapi/index.md
+              - Cheat Sheet: backend/fastapi/cheat-sheet.md
+  - Databases:
+      - databases/index.md
+      - SQL:
+          - databases/sql/index.md
+          - Cheat Sheet: databases/sql/cheat-sheet.md
+      - PostgreSQL:
+          - databases/postgresql/index.md
+          - Cheat Sheet: databases/postgresql/cheat-sheet.md
+      - MongoDB:
+          - databases/mongodb/index.md
+          - Cheat Sheet: databases/mongodb/cheat-sheet.md
+  - AI:
+      - ai/index.md
+      - Cheat Sheet: ai/cheat-sheet.md
+      - Prompting:
+          - ai/prompting/index.md
+          - Refactor React Page: ai/prompting/refactor-react-page.md
+      - LangChain:
+          - ai/langchain/index.md
+          - Cheat Sheet: ai/langchain/cheat-sheet.md
+  - Infrastructure:
+      - Cloud:
+          - cloud/index.md
+          - Cheat Sheet: cloud/cheat-sheet.md
+          - Concepts: cloud/concepts.md
+          - AWS:
+              - cloud/aws/index.md
+              - Cheat Sheet: cloud/aws/cheat-sheet.md
+              - Notes: cloud/aws/notes.md
+          - Azure:
+              - cloud/azure/index.md
+              - Cheat Sheet: cloud/azure/cheat-sheet.md
+              - Notes: cloud/azure/notes.md
+  - Workflow:
+      - Version Control:
+          - version-control/index.md
+          - Git:
+              - version-control/git/index.md
+              - Cheat Sheet: version-control/git/cheat-sheet.md
+              - Commands: version-control/git/commands.md
+              - Concepts: version-control/git/concepts.md
+              - Notes: version-control/git/notes.md
+          - GitHub:
+              - version-control/github/index.md
+              - Multiple Accounts: version-control/github/multiple-accounts.md
+      - Editors:
+          - editors/index.md
+          - VS Code:
+              - editors/vscode/index.md
+              - Cheat Sheet: editors/vscode/cheat-sheet.md
+              - Extensions: editors/vscode/extensions.md
+      - Documentation:
+          - documentation/index.md
+          - MkDocs:
+              - documentation/mkdocs/index.md
+              - Cheat Sheet: documentation/mkdocs/cheat-sheet.md
+              - Setup Guide: documentation/mkdocs/setup-guide.md
+              - Phases: documentation/mkdocs/phases.md
+              - Format Guide: documentation/mkdocs/format-guide.md
+              - Format Demo: documentation/mkdocs/format-demo.md
+              - Config Reference: documentation/mkdocs/config-reference.md

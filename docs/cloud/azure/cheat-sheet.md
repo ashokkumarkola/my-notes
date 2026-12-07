@@ -88,4 +88,4 @@ az keyvault secret show --vault-name kv1 -n db-pass --query value -o tsv
 
 - [AWS cheat sheet](../aws/cheat-sheet.md)
 - [Cloud cheat sheet](../cheat-sheet.md)
-- [Azure notes](azure-notes.md)
+- [Azure notes](notes.md)

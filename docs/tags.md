@@ -8,6 +8,6 @@ Browse notes by tag. Click a tag on any page to land here.
 | Category | `cloud` · `languages` · `frameworks` · `databases` · `fullstack` · `os` · `ide` · `genai` · `tools` |
 | Topic | One per topic folder: `aws`, `python`, `sql`, `git` ... |
 
-Rules: [Conventions → Tags](tools/mkdocs/conventions.md#tags).
+Rules: [Conventions → Tags](about/conventions.md#tags).
 
 <!-- material/tags -->

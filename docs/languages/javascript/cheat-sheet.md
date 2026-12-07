@@ -109,6 +109,6 @@ Falsy: `false` `0` `""` `null` `undefined` `NaN`. Everything else truthy (incl. 
 
 ## Related
 
-- [React](../../frameworks/react/cheat-sheet.md)
-- [Frontend](../../fullstack/frontend/cheat-sheet.md)
+- [React](../../frontend/react/cheat-sheet.md)
+- [Frontend](../../frontend/cheat-sheet.md)
 - [Python](../python/cheat-sheet.md)

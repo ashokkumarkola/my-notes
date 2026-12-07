@@ -132,9 +132,133 @@ nano ~/.bashrc; source ~/.bashrc   # persist
 | `Tab` | Autocomplete |
 | `!!` | Repeat last command |
 
-## Related
+---
 
-- [OS command map](../cheat-sheet.md)
-- [Windows](../windows/cheat-sheet.md)
-- [Terminal notes](terminal.md)
-- [Git](../../tools/git/cheat-sheet.md)
+---
+
+## Troubleshooting
+
+### Network
+
+```bash
+ip addr                    # IP addresses
+ip link                    # interfaces
+ip route                   # routing table
+curl -4 ifconfig.me        # public IP
+resolvectl status          # DNS servers
+dig google.com             # DNS lookup (or: nslookup)
+ping -c 4 google.com       # connectivity
+```
+
+### Ports
+
+```bash
+sudo ss -tulnp             # all listening ports + process
+sudo lsof -i :8000         # who uses port 8000
+sudo fuser -k 8000/tcp     # kill process on port 8000
+nc -zv localhost 5432      # is port open?
+curl -I http://localhost:8000
+```
+
+### Processes
+
+```bash
+ps aux                     # all processes
+pstree                     # tree
+htop                       # interactive
+pgrep NAME                 # find PID
+ps -p PID -f               # details
+kill PID                   # stop
+kill -9 PID                # force stop
+```
+
+### Disk and memory
+
+```bash
+df -h                                # disk usage
+df -i                                # inodes (full even with free space)
+du -sh DIR                           # folder size
+du -ah DIR | sort -rh | head -20     # biggest items
+free -h                              # memory
+```
+
+### Services and logs
+
+```bash
+systemctl list-units --type=service --state=running
+systemctl status SERVICE
+sudo systemctl start SERVICE
+sudo systemctl stop SERVICE
+sudo systemctl restart SERVICE
+sudo systemctl enable SERVICE        # start at boot
+sudo systemctl disable SERVICE
+sudo systemctl enable --now SERVICE           # enable + start
+
+journalctl -u SERVICE -n 100        # last 100 lines
+journalctl -u SERVICE -f            # follow
+journalctl -xe                      # recent errors
+journalctl -b                       # current boot
+```
+
+### Firewall (UFW)
+
+!!! warning
+    On a remote machine, `sudo ufw allow OpenSSH` **before** `sudo ufw enable`, or you lock yourself out.
+
+```bash
+sudo apt install ufw -y
+sudo ufw allow OpenSSH
+sudo ufw enable
+sudo ufw status verbose
+sudo ufw allow 8000/tcp
+sudo ufw status numbered
+sudo ufw delete allow 8000/tcp
+sudo ufw disable
+```
+
+---
+
+## Maintenance
+
+### Routine update
+
+Same as [Update and clean](setup.md#update-and-clean), plus snaps:
+
+```bash
+sudo apt update && sudo apt upgrade -y
+sudo apt autoremove -y && sudo apt clean
+sudo snap refresh
+```
+
+### APT
+
+```bash
+apt search NAME
+apt show NAME
+sudo apt install NAME -y
+sudo apt remove NAME
+sudo apt purge NAME             # also remove config
+apt list --installed
+dpkg -l NAME
+```
+
+### Snap
+
+```bash
+snap find NAME
+sudo snap install NAME
+snap list
+sudo snap refresh NAME
+sudo snap remove NAME
+```
+
+### Power
+
+```bash
+sudo reboot
+sudo poweroff
+sudo shutdown +5          # in 5 minutes
+sudo shutdown -c          # cancel
+```
+
+---

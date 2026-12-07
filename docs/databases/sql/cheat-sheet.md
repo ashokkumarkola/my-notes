@@ -130,6 +130,6 @@ FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDE
 
 ## Related
 
-- [PostgreSQL](../psql/cheat-sheet.md)
+- [PostgreSQL](../postgresql/cheat-sheet.md)
 - [MongoDB](../mongodb/cheat-sheet.md)
-- [Backend](../../fullstack/backend/cheat-sheet.md)
+- [Backend](../../backend/cheat-sheet.md)
